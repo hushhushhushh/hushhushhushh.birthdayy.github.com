@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Rishitaa!</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#4a1f4a;--sub:#8a5a85;--card:rgba(255,255,255,.72);--line:rgba(255,255,255,.9);--pink:#ff5c9d;--gold:#ffb703;
+--g1:#ffd6e8;--g2:#ffe9d6;--g3:#e3d4ff;--field:rgba(255,255,255,.7);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#fff0f8;--sub:#d9b3d6;--card:rgba(48,22,56,.72);--line:rgba(255,255,255,.14);--g1:#3a1240;--g2:#2a1030;--g3:#1c1245;--field:rgba(255,255,255,.08);color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#fff0f8;--sub:#d9b3d6;--card:rgba(48,22,56,.72);--line:rgba(255,255,255,.14);--g1:#3a1240;--g2:#2a1030;--g3:#1c1245;--field:rgba(255,255,255,.08);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+background:radial-gradient(circle at 15% 10%,var(--g1),transparent 55%),radial-gradient(circle at 90% 30%,var(--g3),transparent 55%),radial-gradient(circle at 40% 100%,var(--g2),transparent 60%),var(--g1);
+background-attachment:fixed;display:flex;justify-content:center;padding:26px 16px 50px;overflow-x:hidden}
+#sky,#c{position:fixed;inset:0;pointer-events:none}
+#sky{z-index:0;overflow:hidden}#c{z-index:9}
+.b{position:absolute;bottom:-120px;width:44px;height:56px;border-radius:50% 50% 50% 50%/58% 58% 42% 42%;opacity:.8;animation:rise linear infinite}
+.b:after{content:"";position:absolute;left:50%;top:100%;width:1px;height:50px;background:currentColor;opacity:.4}
+@keyframes rise{to{transform:translateY(-120vh) rotate(8deg)}}
+main{width:100%;max-width:440px;position:relative;z-index:2}
+.flags{display:flex;justify-content:center;margin:0 -16px 10px;height:46px;overflow:hidden}
+.flags i{width:30px;height:38px;margin:0 3px;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:sway 2.4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(6deg)}}
+.card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid var(--line);border-radius:34px;padding:26px 22px 30px;text-align:center;box-shadow:0 20px 60px rgba(255,92,157,.25)}
+.cake{width:190px;margin:0 auto;display:block;cursor:pointer;filter:drop-shadow(0 10px 14px rgba(120,40,100,.25))}
+.fl{transform-origin:50% 100%;animation:fl .5s ease-in-out infinite alternate}.fl:nth-child(2){animation-delay:.15s}.fl:nth-child(3){animation-delay:.3s}
+@keyframes fl{to{transform:scale(.8,1.15) rotate(5deg)}}
+.out .fl{display:none}
+.hb{font-family:"Pacifico","Brush Script MT",cursive;font-size:46px;line-height:1.15;margin:8px 0 0;background:linear-gradient(90deg,#ff5c9d,#ff9a3c,#c26bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.name{font-size:26px;font-weight:600;margin:8px 0 12px;word-break:break-word}
+.name:before,.name:after{content:"✦";color:var(--gold);margin:0 10px;font-size:16px;vertical-align:middle}
+.msg{color:var(--sub);font-size:15.5px;line-height:1.7;margin:0 auto 14px;white-space:pre-wrap;max-width:340px}
+.from{font-family:"Pacifico","Brush Script MT",cursive;font-size:20px;color:var(--pink);margin:0 0 18px}
+button{font:inherit;border:0;border-radius:999px;padding:13px 22px;font-weight:600;cursor:pointer;margin:5px 3px;color:#fff;background:linear-gradient(135deg,#ff5c9d,#ff8a5c);box-shadow:0 8px 20px rgba(255,92,157,.35);transition:transform .15s}
+button:active{transform:scale(.94)}
+button.alt{background:linear-gradient(135deg,#8a6bff,#c26bff);box-shadow:0 8px 20px rgba(138,107,255,.35)}
+details{margin-top:18px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid var(--line);border-radius:22px;padding:14px 16px}
+summary{cursor:pointer;font-weight:600;font-size:15px}
+label{display:block;font-size:12.5px;color:var(--sub);margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;padding:11px 13px;border-radius:14px;border:1px solid var(--line);background:var(--field);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.hint{font-size:12px;color:var(--sub);margin:12px 0 0}
+</style>
+</head>
+<body>
+<div id="sky"></div><canvas id="c"></canvas>
+<main>
+  <div class="flags" id="flags"></div>
+  <section class="card" id="card">
+    <svg class="cake" id="cake" viewBox="0 0 200 190" role="img" aria-label="Birthday cake">
+      <g id="candles">
+        <g><rect x="64" y="40" width="8" height="30" rx="2" fill="#7ac7ff"/><ellipse class="fl" cx="68" cy="32" rx="6" ry="10" fill="#ffb703"/></g>
+        <g><rect x="96" y="34" width="8" height="36" rx="2" fill="#ff7aa8"/><ellipse class="fl" cx="100" cy="26" rx="6" ry="10" fill="#ffb703"/></g>
+        <g><rect x="128" y="40" width="8" height="30" rx="2" fill="#a98bff"/><ellipse class="fl" cx="132" cy="32" rx="6" ry="10" fill="#ffb703"/></g>
+      </g>
+      <rect x="40" y="70" width="120" height="44" rx="12" fill="#ffd1e3"/>
+      <path d="M40 84q10 16 20 0t20 0 20 0 20 0 20 0 20 0v-4a12 12 0 0 0-12-10H52a12 12 0 0 0-12 10z" fill="#fff"/>
+      <rect x="20" y="112" width="160" height="56" rx="14" fill="#ff8fb8"/>
+      <path d="M20 126q13 18 26 0t26 0 26 0 26 0 26 0 26 0v-2a14 14 0 0 0-14-12H34a14 14 0 0 0-14 12z" fill="#fff"/>
+      <circle cx="60" cy="150" r="4" fill="#ffe27a"/><circle cx="100" cy="154" r="4" fill="#7ac7ff"/><circle cx="140" cy="150" r="4" fill="#ffe27a"/>
+      <ellipse cx="100" cy="172" rx="90" ry="8" fill="#e8b4d0"/>
+    </svg>
+    <div class="hb">Happy Birthday</div>
+    <div class="name" id="n">Rishitaa 🫀✨</div>
+    <p class="msg" id="m">To the sweetest soul who makes every day brighter 🌸 May your birthday be as sugary as cake, as sparkly as confetti, and full of all the little things that make your heart smile 💖</p>
+    <p class="from" id="f">With love, Me 💖</p>
+    <button id="party">🎊 Celebrate</button><button class="alt" id="wish">🕯️ Blow the candles</button>
+  </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const cols=['#ff5c9d','#ffb703','#4cc9f0','#7ae582','#b388ff','#ff7b54'];
+$('flags').innerHTML=Array.from({length:12},(_,i)=>`<i style="background:${cols[i%6]};animation-delay:${i*.15}s"></i>`).join('');
+$('sky').innerHTML=Array.from({length:12},(_,i)=>`<div class="b" style="left:${i*8.5}%;color:${cols[i%6]};background:${cols[i%6]};animation-duration:${14+i%5*4}s;animation-delay:-${i*2.3}s;transform:scale(${.7+i%3*.25})"></div>`).join('');
+const cv=$('c'),x=cv.getContext('2d');let ps=[],run=false;
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function burst(n){
+  for(let i=0;i<n;i++)ps.push({x:Math.random()*cv.width,y:-10-Math.random()*cv.height*.3,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,r:4+Math.random()*6,c:cols[i%6],a:Math.random()*6,va:(Math.random()-.5)*.3,s:i%4==0});
+  if(!run){run=true;tick()}
+}
+function tick(){
+  x.clearRect(0,0,cv.width,cv.height);
+  ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;
+    if(p.s){x.beginPath();x.arc(0,0,p.r*.7,0,7);x.fill()}else x.fillRect(-p.r,-p.r/2,p.r*2,p.r);x.restore()});
+  ps=ps.filter(p=>p.y<cv.height+20);
+  if(ps.length)requestAnimationFrame(tick);else{run=false;x.clearRect(0,0,cv.width,cv.height)}
+}
+$('party').onclick=()=>burst(160);
+$('cake').onclick=()=>burst(80);
+$('wish').onclick=()=>{$('cake').classList.add('out');setTimeout(()=>{burst(220);setTimeout(()=>$('cake').classList.remove('out'),3000)},700)};
+setTimeout(()=>burst(120),400);
+</script>
+</body>
+</html>
